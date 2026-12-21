@@ -54,6 +54,19 @@ export default async function ServicePage({ params }: Props) {
             ))}
           </div>
 
+          {service.sections && service.sections.length > 0 && (
+            <div className="mt-8 max-w-3xl space-y-8">
+              {service.sections.map((section) => (
+                <div key={section.heading}>
+                  <h2 className="text-xl font-bold text-heading mb-4">{section.heading}</h2>
+                  {section.paragraphs.map((p, i) => (
+                    <p key={i} className="text-body leading-relaxed mb-4">{p}</p>
+                  ))}
+                </div>
+              ))}
+            </div>
+          )}
+
           <div className="mt-10 table-scroll rounded-[8px] border border-border">
             <table className="w-full min-w-[32rem] text-sm border-collapse overflow-hidden">
               <thead>

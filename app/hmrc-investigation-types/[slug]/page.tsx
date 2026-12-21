@@ -56,6 +56,7 @@ export default async function HmrcInvestigationPage({ params }: Props) {
         ]}
         paragraphs={investigation.paragraphs}
         faqs={investigation.faqs}
+        sections={investigation.sections}
         relatedLinks={relatedLinks}
       />
     </>

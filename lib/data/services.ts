@@ -1,4 +1,5 @@
 import type { FAQ } from "@/lib/schema";
+import type { ContentSection } from "@/lib/data/tax-dispute-types";
 
 export type Service = {
   id: string;
@@ -10,6 +11,7 @@ export type Service = {
   paragraphs: string[];
   methodology: { aspect: string; detail: string }[];
   faqs: FAQ[];
+  sections?: ContentSection[];
   relatedHref: string;
 };
 
@@ -59,7 +61,8 @@ export const services: Service[] = [
       "Expert review and challenge of HMRC's financial reconstruction methodology, including cases where HMRC relied on flawed data, ignored actual circumstances, or failed to apply its own approved reconstruction methods.",
     paragraphs: [
       "HMRC frequently relies on forensic reconstructions to estimate undeclared income in direct tax investigations. A tax expert witness challenges whether the correct methodology was applied and whether the figures are supportable against HMRC's own published guidance.",
-      "Common failures include applying industry mark-ups without regard to the specific business model, lifestyle analysis using incomplete data, and ignoring HMRC's approved reconstruction methods. In one case, independent review reduced alleged undeclared income from £600,000 to £100,000.",
+      // Previous (case example that cannot be verified): "...ignoring HMRC's approved reconstruction methods. In one case, independent review reduced alleged undeclared income from £600,000 to £100,000.",
+      "Common failures include applying industry mark-ups without regard to the specific business model, lifestyle analysis using incomplete data, and ignoring HMRC's approved reconstruction methods.",
       "Methodology challenge is equally important in COP8 and COP9 investigations before settlement, and in FTT proceedings where HMRC's reconstruction forms the basis of the assessment.",
     ],
     methodology: [
@@ -84,18 +87,47 @@ export const services: Service[] = [
   },
   {
     id: "vat-dispute-evidence",
-    title: "VAT Dispute Expert Evidence",
-    shortTitle: "VAT Dispute Expert Evidence",
-    metaTitle: "VAT Dispute Expert Witness UK | MTIC & Input Tax",
+    // Previous title/shortTitle: "VAT Dispute Expert Evidence"
+    title: "VAT Tribunal Expert Witness",
+    shortTitle: "VAT Tribunal Expert Witness",
+    // Previous metaTitle: "VAT Dispute Expert Witness UK | MTIC & Input Tax"
+    metaTitle: "VAT Tribunal Expert Witness UK | MTIC & Input Tax",
+    // Previous metaDescription: "VAT dispute expert witness evidence for UK FTT proceedings. MTIC fraud knowledge test, input tax denial, and technical VAT analysis."
     metaDescription:
-      "VAT dispute expert witness evidence for UK FTT proceedings. MTIC fraud knowledge test, input tax denial, and technical VAT analysis.",
+      "VAT tribunal expert witness evidence for First-tier Tribunal appeals: MTIC knowledge test, input tax denial, VAT assessments, supply classification and partial exemption.",
     description:
       "Expert evidence for VAT disputes including MTIC fraud input tax denial, knowledge test analysis under Mobilx v HMRC, and technical VAT treatment of complex transactions.",
     paragraphs: [
       "VAT disputes before the FTT frequently require expert evidence on the knowledge test in MTIC fraud cases, technical supply classification, and input tax entitlement. The tax expert witness provides independent analysis separate from forensic transaction tracing.",
-      "Under Mobilx Ltd v HMRC [2010], HMRC must prove actual or constructive knowledge before denying input tax. Expert evidence on due diligence, red flags, and the knowledge test has achieved cancellation of substantial VAT assessments.",
+      // Previous (outcome claim that cannot be verified): "Under Mobilx Ltd v HMRC [2010], HMRC must prove actual or constructive knowledge before denying input tax. Expert evidence on due diligence, red flags, and the knowledge test has achieved cancellation of substantial VAT assessments.",
+      "Under Mobilx Ltd v HMRC [2010], HMRC must prove actual or constructive knowledge before denying input tax. Expert evidence on due diligence and the commercial features of the transactions helps the tribunal decide whether that test is met.",
       "VAT expert witnesses also address technical VAT treatment disputes including place of supply, zero-rating, and partial exemption methodology.",
     ],
+    // Added 2026-12-21 from Keyword Planner and Search Console data.
+    sections: [
+      {
+        heading: "VAT appeals at the First-tier Tribunal",
+        paragraphs: [
+          "VAT appeals are heard by the First-tier Tribunal (Tax Chamber), which took over the work of the former VAT and Duties Tribunal in April 2009. Appeals on points of law go to the Upper Tribunal (Tax and Chancery Chamber) and from there to the Court of Appeal.",
+          "An appeal is usually made within 30 days of HMRC's decision, or of the conclusion of a statutory review if one is accepted. The tribunal can direct whether expert evidence is allowed and whether the parties must use a single joint expert, under rule 15 of the Tax Chamber Rules.",
+        ],
+      },
+      {
+        heading: "VAT disputes where expert evidence is used",
+        paragraphs: [
+          "MTIC and input tax denial: due diligence, commercial features of the transactions and the knowledge test. See our MTIC fraud page for how missing trader and carousel fraud work.",
+          "VAT assessments based on estimates: whether HMRC's best judgement assessment, sampling or reconstruction of sales is reasonable and correctly calculated.",
+          "Technical liability questions: single or multiple supplies, zero-rating and exemption, place of supply, and partial exemption special methods.",
+        ],
+      },
+      {
+        heading: "Choosing a VAT tribunal expert",
+        paragraphs: [
+          "The expert should have practical VAT experience in the relevant sector and type of dispute, and should be independent of the parties. The expert's duty is to the tribunal: the report should set out the facts and assumptions relied on, explain the reasoning, and acknowledge points that do not favour the instructing party.",
+        ],
+      },
+    ],
+
     methodology: [
       { aspect: "Knowledge test", detail: "Analysis of actual and constructive knowledge of fraud connection" },
       { aspect: "Due diligence", detail: "Review of commercial checks and red flag assessment" },
@@ -107,6 +139,16 @@ export const services: Service[] = [
         question: "What is the Mobilx knowledge test?",
         answer:
           "Mobilx Ltd v HMRC [2010] established that HMRC must prove actual or constructive knowledge of a connection to MTIC fraud before denying input tax. The tax expert analyses due diligence performed and whether a reasonable business would have known of the fraud connection.",
+      },
+      {
+        question: "What happened to the VAT and Duties Tribunal?",
+        answer:
+          "It was replaced in April 2009, when its work moved to the First-tier Tribunal (Tax Chamber). VAT appeals are now heard there, with appeals on points of law to the Upper Tribunal.",
+      },
+      {
+        question: "Can a VAT expert help before an appeal is lodged?",
+        answer:
+          "Yes. An expert can review HMRC's decision or assessment early, which helps the legal team decide whether to ask for a statutory review or appeal to the tribunal, usually within 30 days of the decision.",
       },
       {
         question: "When is VAT expert evidence needed alongside forensic accounting?",
@@ -220,11 +262,14 @@ export const services: Service[] = [
   },
   {
     id: "tax-professional-negligence",
-    title: "Tax Professional Negligence",
+    // Previous title: "Tax Professional Negligence"
+    title: "Negligent Tax Advice: Tax Professional Negligence",
     shortTitle: "Tax Professional Negligence",
-    metaTitle: "Tax Professional Negligence Expert Witness UK",
+    // Previous metaTitle: "Tax Professional Negligence Expert Witness UK"
+    metaTitle: "Negligent Tax Advice: Tax Adviser Negligence Expert",
+    // Previous metaDescription: "Expert witness evidence for UK tax professional negligence claims. Standard of care, PCRT, but-for analysis, and loss quantification."
     metaDescription:
-      "Expert witness evidence for UK tax professional negligence claims. Standard of care, PCRT, but-for analysis, and loss quantification.",
+      "Expert witness evidence in negligent tax advice claims against accountants and tax advisers: standard of care, PCRT, causation, loss and time limits.",
     description:
       "Expert opinions on standard of care in tax advice, whether advice fell below the required standard, the correct advice that should have been given, and loss causation in professional negligence claims.",
     paragraphs: [
@@ -232,6 +277,43 @@ export const services: Service[] = [
       "The but-for position establishes what the claimant's tax position would have been had competent advice been given. The difference between this and actual tax paid, including penalties and interest, represents recoverable loss subject to SAAMCo scope limitations.",
       "Expert evidence addresses both the technical correctness of the advice and whether material risks were properly communicated to the client.",
     ],
+    // Added 2026-12-21 from Keyword Planner and Search Console data.
+    sections: [
+      {
+        heading: "Common types of negligent tax advice claim",
+        paragraphs: [
+          "Claims commonly involve a missed relief, election or claim (for example a section 431 election on employment-related securities, or a capital gains relief that was not claimed in time), advice on residence or domicile that turned out to be wrong, failure to warn of the risks of a tax avoidance scheme, missed filing or payment deadlines, or advice on a transaction that did not take account of a relevant tax charge.",
+          "Not every unwelcome tax outcome is negligence. The question is whether the advice fell below the standard of a reasonably competent adviser at the time it was given, judged on the law and practice that applied then rather than with hindsight.",
+        ],
+      },
+      {
+        heading: "The standard of care and PCRT",
+        paragraphs: [
+          "The court asks what a reasonably competent tax adviser, practising in the relevant field, would have done. The independent expert explains what that standard required on the facts. Professional Conduct in Relation to Taxation (PCRT), published jointly by professional bodies including CIOT, ATT, ICAEW and ACCA, is often relevant to the expectations of advisers who are members of those bodies.",
+          "The scope of the retainer matters: an adviser is generally judged on the work they agreed to do, although a competent adviser may still be expected to warn of obvious risks they come across.",
+        ],
+      },
+      {
+        heading: "Causation, loss and scope of duty",
+        paragraphs: [
+          "The claimant must show that competent advice would have led to a better outcome, and what that outcome would have been. The expert usually models the \"but-for\" tax position and compares it with the actual position, including additional tax, interest and penalties.",
+          "Recoverable loss is limited to losses within the scope of the adviser's duty. The Supreme Court reviewed this in Manchester Building Society v Grant Thornton UK LLP [2021] UKSC 20, a case about negligent accounting advice.",
+        ],
+      },
+      {
+        heading: "Time limits",
+        paragraphs: [
+          "Negligence claims are subject to the Limitation Act 1980. The general period is six years, with an alternative three-year period from when the claimant knew enough to bring a claim in some negligence cases, subject to a 15-year longstop. Because time limits can be decisive, claimants should take legal advice early.",
+        ],
+      },
+      {
+        heading: "What the expert needs",
+        paragraphs: [
+          "The engagement letter and scope of work, the advice given and the information the adviser had at the time, the relevant tax returns and HMRC correspondence, and details of the outcome, such as an HMRC assessment or tribunal decision.",
+        ],
+      },
+    ],
+
     methodology: [
       { aspect: "Standard of care", detail: "Assessment against reasonably competent tax adviser benchmark" },
       { aspect: "PCRT compliance", detail: "Review against Professional Conduct in Relation to Taxation" },
@@ -248,6 +330,21 @@ export const services: Service[] = [
         question: "How is loss quantified in a tax negligence claim?",
         answer:
           "The but-for position is established and compared to the actual tax paid including penalties and interest. The difference is the recoverable loss, subject to any SAAMCo scope of duty limitations on the adviser's responsibility.",
+      },
+      {
+        question: "Can I claim against my accountant for negligent tax advice?",
+        answer:
+          "Possibly, if the advice fell below the standard of a reasonably competent adviser and that caused you a loss. A solicitor advises on whether to bring a claim; a tax expert witness gives independent evidence on the standard of care and the tax position.",
+      },
+      {
+        question: "How long do I have to bring a tax negligence claim?",
+        answer:
+          "Generally six years under the Limitation Act 1980, with an alternative three-year period from when you knew enough to claim in some cases, subject to a 15-year longstop. Take legal advice early, because time limits can end a claim.",
+      },
+      {
+        question: "What is the difference between negligent tax advice and a tax dispute with HMRC?",
+        answer:
+          "A dispute with HMRC concerns how much tax is due. A negligence claim is against the adviser, for the loss caused by advice that fell below the required standard. The two often follow each other: an HMRC assessment may reveal that the original advice was wrong.",
       },
     ],
     relatedHref: "/tax-dispute-types/tax-professional-negligence",
@@ -281,7 +378,8 @@ export const services: Service[] = [
       {
         question: "What is the difference between COP8 and COP9 expert support?",
         answer:
-          "COP8 is HMRC's civil fraud investigation without the criminal route offer. COP9 is the Contractual Disclosure Facility where refusal leads to criminal investigation. Both require expert methodology review, but COP9 demands particular care on disclosure completeness and accuracy.",
+          // Previous: "COP8 is HMRC's civil fraud investigation without the criminal route offer. COP9 is the Contractual Disclosure Facility where refusal leads to criminal investigation. Both require expert methodology review, but COP9 demands particular care on disclosure completeness and accuracy.",
+          "COP8 is HMRC's civil investigation procedure without the criminal route offer. COP9 offers the Contractual Disclosure Facility; if the offer is rejected or not answered within 60 days, HMRC may begin a criminal investigation. Both can require expert methodology review, but COP9 demands particular care on disclosure completeness and accuracy.",
       },
     ],
     relatedHref: "/hmrc-investigation-types/code-of-practice-9-cop9",

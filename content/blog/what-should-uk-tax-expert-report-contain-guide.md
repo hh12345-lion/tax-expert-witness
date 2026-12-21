@@ -1,9 +1,11 @@
 ---
-seoTitle: "What a UK Tax Expert Witness Report Should Contain"
+# Previous seoTitle: "What a UK Tax Expert Witness Report Should Contain"
+seoTitle: "Tax Expert Witness Reports: CPR Part 35 & FTT Guide"
 title: "What Should a UK Tax Expert Witness Report Contain? A Practical Guide for Solicitors"
-description: "A practical guide for solicitors on the instructions, analysis, assumptions, limitations and conclusions that may appear in a UK tax expert witness report."
+# Previous description: "A practical guide for solicitors on the instructions, analysis, assumptions, limitations and conclusions that may appear in a UK tax expert witness report."
+description: "What a UK tax expert witness report should contain: instructions, analysis, assumptions, CPR Part 35, FTT and criminal rules, single joint experts, rebuttal reports and fees."
 date: "2026-09-29"
-updated: "2026-09-29"
+updated: "2026-12-21"
 image: "/images/blog/what-should-uk-tax-expert-report-contain-guide.webp"
 imageAlt: "Professional reviewing tax documents, charts and financial analysis at a desk"
 ---
@@ -195,6 +197,48 @@ The applicable requirements can vary depending on whether the evidence is being 
 
 For that reason, a report should be prepared with the relevant procedural framework in mind rather than relying on a generic template without considering the circumstances of the case.
 
+### Civil courts: CPR Part 35
+
+In the civil courts, including professional negligence claims against tax advisers, expert evidence is governed by **Part 35 of the Civil Procedure Rules** and its Practice Direction. Rule 35.3 states that the expert's duty is to help the court on matters within their expertise, and that this duty overrides any obligation to the person instructing or paying them.
+
+Rule 35.10 deals with the contents of the report. Among other things, the report must state that the expert understands their duty to the court and has complied with it, and must set out the substance of all material instructions on which it is based. The Practice Direction adds further requirements, including a statement of truth.
+
+### Tax appeals: the First-tier Tribunal
+
+Tax appeals to the First-tier Tribunal follow the **Tribunal Procedure (First-tier Tribunal) (Tax Chamber) Rules 2009**, not the Civil Procedure Rules. Under rule 15, the tribunal can give directions on whether the parties may or must provide expert evidence and whether they must jointly appoint a single expert.
+
+The tribunal's directions in the case set out what is required. Experts are generally expected to show the same independence and transparency that CPR Part 35 requires, so a report written to Part 35 standards is a sensible starting point unless the directions say otherwise.
+
+### Criminal proceedings: Criminal Procedure Rules Part 19
+
+In criminal tax cases, expert evidence is governed by **Part 19 of the Criminal Procedure Rules**. Rule 19.2 sets out the expert's duty to the court and rule 19.4 sets out what the report must contain.
+
+## 11. Single Joint Experts
+
+Instead of each party instructing its own expert, the court can direct that evidence on an issue is given by a **single joint expert** (CPR rules 35.7 and 35.8). Both parties instruct the same expert, and each may send instructions, with a copy to the other party. The First-tier Tribunal has a similar power under rule 15 of its rules, and the criminal courts under rule 19.7.
+
+A single joint expert can save cost where the issue is narrow or largely technical. Where the parties' positions on the tax analysis are far apart, separate experts are more common.
+
+## 12. Written Questions and Responding to the Other Side's Expert
+
+Under CPR rule 35.6, a party may put written questions to the other side's expert, normally within 28 days of the report being served and for the purpose of clarifying the report. The answers are treated as part of the report.
+
+Where each side has its own expert, the court often directs a discussion between the experts and a joint statement setting out where they agree and disagree, with reasons. A party may also ask its own expert to comment on the other expert's report, sometimes called a supplemental or reply report. Whatever the format, the expert remains independent: a reply should address the technical points, not argue the case.
+
+## 13. How Tax Expert Witness Fees Are Usually Structured
+
+There is no standard fee for a tax expert witness report. Fees are usually charged at hourly rates or as a fixed fee for a defined scope of work, and the expert should give an estimate before starting.
+
+The cost mainly depends on:
+
+- The number of tax issues and periods the expert is asked to cover
+- The volume and condition of the documents
+- Whether the expert must respond to another expert's report or attend an experts' discussion
+- Whether the expert is needed to give oral evidence at the hearing
+- The timetable set by the court or tribunal
+
+In civil proceedings the court can limit the amount of expert fees one party can recover from another (CPR rule 35.4(4)), so it is worth agreeing the scope and budget at the outset. An expert's fee must never depend on the outcome of the case.
+
 ## How Solicitors Can Review a Tax Expert Witness Report
 
 When reviewing a **tax expert report**, solicitors may wish to consider several practical questions.
@@ -233,7 +277,7 @@ If new evidence could affect a material assumption or conclusion, its significan
 
 ## Conclusion
 
-A **UK tax expert witness report** may include the expert's qualifications, instructions, material considered, factual assumptions, relevant tax framework, analysis, opinion, supporting sources and applicable declarations.
+A **UK tax expert witness report** may include the expert's qualifications, instructions, material considered, factual assumptions, relevant tax framework, analysis, opinion, supporting sources and applicable declarations. The procedural rules differ between the civil courts (CPR Part 35), the First-tier Tribunal (the Tax Chamber Rules) and the criminal courts (Criminal Procedure Rules Part 19), but the expert's overriding duty is the same in each.
 
 For solicitors, careful instructions can help establish the questions the tax expert is being asked to address. When reviewing the completed report, particular attention may be appropriate to the expert's reasoning, assumptions, limitations and the connection between the evidence and conclusions.
 
@@ -241,4 +285,4 @@ The precise requirements for expert evidence depend on the proceedings and circu
 
 **Disclaimer:** This article provides general information about tax expert witness reports in the UK and is not legal, tax or procedural advice. Requirements for expert evidence can vary according to the proceedings and circumstances of an individual case.
 
-*Last Reviewed: September 2026*
+*Last Reviewed: December 2026*

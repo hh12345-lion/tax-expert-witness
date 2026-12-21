@@ -236,7 +236,8 @@ export default function TaxDisputesExplainedPage() {
 
           <h2>2025 to 2026 Enforcement Context</h2>
           <p>
-            The current tax disputes landscape is shaped by three significant developments: HMRC&apos;s dramatically increased transfer pricing yield, the ongoing debate about COP9 methodology (highlighted by judicial scrutiny including HMRC v Harte [2026]), and continued MTIC VAT enforcement with successful expert challenges cancelling substantial assessments. Tax expert evidence is increasingly decisive in tribunal outcomes.{" "}
+            The current tax disputes landscape is shaped by three significant developments: HMRC&apos;s dramatically increased transfer pricing yield, the ongoing debate about COP9 methodology (highlighted by judicial scrutiny including HMRC v Harte [2026]), and continued MTIC VAT enforcement. Independent tax expert evidence helps tribunals test HMRC&apos;s figures and technical analysis.{" "}
+            {/* Previous ending: "...and continued MTIC VAT enforcement with successful expert challenges cancelling substantial assessments. Tax expert evidence is increasingly decisive in tribunal outcomes." */}
             <Link href="/guides/hmrc-enforcement-update-2025">HMRC enforcement update 2025 to 2026 →</Link>
           </p>
         </div>

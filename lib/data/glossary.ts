@@ -59,7 +59,8 @@ export const glossaryTerms: GlossaryTerm[] = [
     id: "cop9",
     question: "COP9 / Contractual Disclosure Facility (CDF)",
     answer:
-      "COP9 is HMRC's most serious civil investigation procedure. The taxpayer makes a full disclosure of deliberate tax fraud in exchange for civil settlement. Refusal leads to criminal investigation.",
+      // Previous: "COP9 is HMRC's most serious civil investigation procedure. The taxpayer makes a full disclosure of deliberate tax fraud in exchange for civil settlement. Refusal leads to criminal investigation.",
+      "COP9 is the procedure HMRC uses where it suspects tax fraud. The taxpayer makes a full disclosure of deliberate behaviour under the Contractual Disclosure Facility in exchange for a civil investigation. If the offer is rejected or not answered within 60 days, HMRC may begin a criminal investigation.",
     link: { label: "COP9 Investigations", href: "/hmrc-investigation-types/code-of-practice-9-cop9" },
   },
   {
@@ -71,9 +72,11 @@ export const glossaryTerms: GlossaryTerm[] = [
   },
   {
     id: "crpr-part-33",
-    question: "CrPR Part 33",
+    // Previous entry: "CrPR Part 33" / "CrPR Part 33 governs expert evidence in criminal proceedings. Tax expert witnesses in HMRC criminal investigations produce CrPR Part 33 compliant reports challenging prosecution financial reconstructions."
+    // Expert evidence is Part 19 of the Criminal Procedure Rules; Part 33 covers confiscation.
+    question: "Criminal Procedure Rules Part 19",
     answer:
-      "CrPR Part 33 governs expert evidence in criminal proceedings. Tax expert witnesses in HMRC criminal investigations produce CrPR Part 33 compliant reports challenging prosecution financial reconstructions.",
+      "Part 19 of the Criminal Procedure Rules governs expert evidence in criminal proceedings. Rule 19.2 sets out the expert's duty to the court and rule 19.4 the content of the report. Tax expert witnesses in HMRC criminal cases prepare reports under Part 19. (Part 33 of the rules covers confiscation proceedings.)",
     link: { label: "HMRC Criminal Investigation", href: "/hmrc-investigation-types/hmrc-criminal-investigation" },
   },
   {

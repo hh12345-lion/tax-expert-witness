@@ -10,6 +10,7 @@ export type Guide = {
 
 export const guides: Guide[] = [
   {
+    // 2026-12-21: removed the unverifiable sentence "Recent successes include cancellation of assessments exceeding £1.3 million where expert evidence demonstrated the knowledge test was not met." from the MTIC section.
     slug: "hmrc-enforcement-update-2025",
     title: "HMRC Enforcement Update 2025 to 2026: Transfer Pricing, COP9, and MTIC",
     shortTitle: "HMRC Enforcement Update 2025 to 2026",
@@ -31,7 +32,7 @@ export const guides: Guide[] = [
       <p>In HMRC v Harte [2026] UKUT, the Upper Tribunal upheld the FTT's finding that HMRC had incorrectly applied extended time limits in relation to a discovery assessment. The decision drew sharp judicial criticism of HMRC's procedural approach, highlighting that challenging HMRC's methodology and procedural decisions is as important as challenging the substantive tax analysis.</p>
 
       <h2>MTIC VAT Enforcement</h2>
-      <p>MTIC VAT assessments continue to be challenged through expert evidence on the knowledge test established in Mobilx Ltd v HMRC [2010]. Recent successes include cancellation of assessments exceeding £1.3 million where expert evidence demonstrated the knowledge test was not met. Robust due diligence analysis combined with expert evidence remains the most effective defence strategy.</p>
+      <p>MTIC VAT assessments continue to be challenged through expert evidence on the knowledge test established in Mobilx Ltd v HMRC [2010]. Robust due diligence analysis combined with independent expert evidence helps the tribunal decide whether the knowledge test is met.</p>
 
       <h2>What Solicitors Should Do</h2>
       <ul>
@@ -75,6 +76,7 @@ export const guides: Guide[] = [
     `,
   },
   {
+    // 2026-12-21: replaced the unverifiable section "Case Study: £600,000 to £100,000" ("In one case, HMRC relied on a forensic accountant's reconstruction showing undeclared takings of £600,000 ... the correct figure was £100,000.") with "Why Methodology Matters".
     slug: "hmrc-methodology-challenge-guide",
     title: "Challenging HMRC's Methodology: How Tax Expert Witnesses Help",
     shortTitle: "Challenging HMRC Methodology",
@@ -90,8 +92,8 @@ export const guides: Guide[] = [
       <h2>HMRC's Approved Methods</h2>
       <p>HMRC publishes guidance on approved reconstruction methods including the cash flow method, the mark-up/margin method, and the lifestyle method. Where HMRC fails to follow its own approved methods, a tax expert witness can demonstrate the correct approach and produce more reliable results.</p>
 
-      <h2>Case Study: £600,000 to £100,000</h2>
-      <p>In one case, HMRC relied on a forensic accountant's reconstruction showing undeclared takings of £600,000. Independent expert review indicated the HMRC report relied on flawed and untested data, ignored actual circumstances, and did not accord with HMRC's own approved reconstruction methods, the correct figure was £100,000. This demonstrates the decisive impact expert methodology challenge can have on dispute outcomes.</p>
+      <h2>Why Methodology Matters</h2>
+      <p>A reconstruction can only be as reliable as its data and method. Where HMRC's figures rest on untested data, mark-ups that do not fit the business, or a method that departs from HMRC's own guidance, independent expert review can show whether the figures stand up and what a supportable figure would be.</p>
 
       <h2>Common Methodology Failures</h2>
       <ul>
@@ -130,6 +132,7 @@ export const guides: Guide[] = [
     `,
   },
   {
+    // 2026-12-21: removed the unverifiable sentence "Strong due diligence evidence combined with expert analysis has achieved cancellation of assessments exceeding £1.3 million." from the Due Diligence section.
     slug: "vat-mtic-knowledge-test-guide",
     title: "MTIC VAT Fraud & the Knowledge Test: Expert Evidence Guide",
     shortTitle: "MTIC Knowledge Test Guide",
@@ -146,7 +149,8 @@ export const guides: Guide[] = [
       <p>In Mobilx Ltd v HMRC [2010], the Court of Appeal confirmed that HMRC must prove actual or constructive knowledge before denying input tax. The test requires careful alignment of evidence with legal principles, HMRC cannot simply deny input tax because a transaction was connected to fraud; it must prove the taxpayer knew or should have known.</p>
 
       <h2>Due Diligence Evidence</h2>
-      <p>The tax expert witness assesses whether the knowledge test is met by analysing the due diligence performed, red flags present in the transaction chain, and whether a reasonable business in the same position would have known the transactions were connected to fraud. Strong due diligence evidence combined with expert analysis has achieved cancellation of assessments exceeding £1.3 million.</p>
+      <p>The tax expert witness analyses the due diligence performed, the features of the transaction chain, and how a reasonable business in the same position would have viewed the transactions, so the tribunal can decide whether the knowledge test is met.</p>
+      <p>For how missing trader and carousel fraud work, see <a href="/tax-dispute-types/vat-mtic-fraud-disputes">MTIC fraud explained</a>.</p>
 
       <h2>Expert Witness Role</h2>
       <p>The expert provides independent analysis of the knowledge test, reviews transaction chains, assesses commercial checks performed, and produces CPR Part 35 compliant reports for FTT proceedings. Early instruction during the investigation phase can inform representations before assessments are finalised.</p>
@@ -173,6 +177,9 @@ export const guides: Guide[] = [
 
       <h2>PCRT Requirements</h2>
       <p>Professional Conduct in Relation to Taxation sets standards for tax advisers including competence, integrity, and appropriate advice on material risks. Breach of PCRT standards supports a finding of negligence, though the expert must also address the broader common law standard of care applicable to professional advisers.</p>
+
+      <h2>More on Negligent Tax Advice</h2>
+      <p>For common types of claim, causation, time limits and what the expert needs, see our main page on <a href="/services/tax-professional-negligence">negligent tax advice and tax professional negligence</a>.</p>
     `,
   },
 ];

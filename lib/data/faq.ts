@@ -29,7 +29,8 @@ export const faqItems: FAQ[] = [
   {
     question: "How do tax expert witnesses challenge HMRC's methodology?",
     answer:
-      "Tax expert witnesses identify where HMRC's reconstruction relies on flawed data, ignores actual circumstances, or fails to apply HMRC's own approved methods. In one case, independent review reduced HMRC's alleged undeclared income from £600,000 to £100,000 by demonstrating methodology failures in the original reconstruction.",
+      // Previous answer ended (case example that cannot be verified): "In one case, independent review reduced HMRC's alleged undeclared income from £600,000 to £100,000 by demonstrating methodology failures in the original reconstruction."
+      "Tax expert witnesses identify where HMRC's reconstruction relies on flawed data, ignores actual circumstances, or fails to apply HMRC's own approved methods, and where appropriate produce an independent calculation of the correct figure.",
   },
   {
     question: "What are the main types of tax dispute requiring expert evidence?",

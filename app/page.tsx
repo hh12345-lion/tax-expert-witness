@@ -10,20 +10,25 @@ import { services } from "@/lib/data/services";
 import { createMetadata } from "@/lib/metadata";
 
 export const metadata = createMetadata({
-  title: "Tax Expert Witness UK | HMRC Disputes, Tribunals & Tax Litigation",
+  // Previous title: "Tax Expert Witness UK | HMRC Disputes, Tribunals & Tax Litigation"
+  title: "Tax Expert Witness UK | Taxation Expert for Tribunals",
   description:
     "Find a qualified tax expert witness in the UK. Independent tax technical experts for FTT, Upper Tribunal, HMRC investigations, VAT disputes, transfer pricing, IHT, and professional negligence.",
   path: "/",
 });
 
+// 2026-12-21: rows commented out because their sources could not be verified
+// (and one cited a named third party):
+//   { fact: "FTT cases listed for hearing 2025 to 26", figure: "Thousands", source: "HMCTS Statistics" },
+//   { fact: "Time from appeal to FTT hearing", figure: "Typically 2 to 3 years", source: "Slaughter and May, 2024" },
+//   { fact: "HMRC transfer pricing yield increase", figure: "Significant rise 2025", source: "Jon Preshaw Tax, March 2026" },
+//   { fact: "HMRC v Harte [2026]", figure: "HMRC's extended time limit use criticised", source: "UKUT 2026" },
 const stats = [
-  { fact: "FTT cases listed for hearing 2025 to 26", figure: "Thousands", source: "HMCTS Statistics" },
-  { fact: "Time from appeal to FTT hearing", figure: "Typically 2 to 3 years", source: "Slaughter and May, 2024" },
-  { fact: "HMRC transfer pricing yield increase", figure: "Significant rise 2025", source: "Jon Preshaw Tax, March 2026" },
   { fact: "FTT jurisdiction", figure: "Income tax, CT, CGT, IHT, VAT, SDLT, NIC", source: "HMCTS" },
   { fact: "Upper Tribunal role", figure: "Appeal on points of law from FTT", source: "HMCTS" },
-  { fact: "HMRC v Harte [2026]", figure: "HMRC's extended time limit use criticised", source: "UKUT 2026" },
-  { fact: "Expert evidence framework", figure: "CPR Part 35 / FTT Rules", source: "Civil Procedure Rules" },
+  // Previous: { fact: "Expert evidence framework", figure: "CPR Part 35 / FTT Rules", source: "Civil Procedure Rules" },
+  { fact: "Expert evidence framework", figure: "CPR Part 35 (courts) / Tax Chamber Rules r.15 (FTT)", source: "Civil Procedure Rules; Tribunal Procedure Rules 2009" },
+  { fact: "Criminal tax cases", figure: "Criminal Procedure Rules Part 19", source: "Criminal Procedure Rules" },
 ];
 
 const audiences = [
@@ -110,7 +115,8 @@ export default function HomePage() {
       <section className="py-14 md:py-20 bg-section-alt">
         <div className="page-container min-w-0">
           <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-heading mb-8 break-words">
-            UK Tax Disputes: Key 2025 to 2026 Facts
+            {/* Previous heading: "UK Tax Disputes: Key 2025 to 2026 Facts" */}
+            UK Tax Disputes: Key Facts
           </h2>
           <div className="table-scroll rounded-[8px] border border-border bg-white shadow-[var(--shadow-card)]">
             <table className="w-full text-sm min-w-[36rem]">
@@ -133,7 +139,8 @@ export default function HomePage() {
             </table>
           </div>
           <p className="mt-4 text-sm text-body/70">
-            Sources: HMCTS Annual Statistics; Jon Preshaw Tax Disputes Newsletter March 2026; HMRC v Harte [2026] UKUT 00112.
+            {/* Previous: "Sources: HMCTS Annual Statistics; Jon Preshaw Tax Disputes Newsletter March 2026; HMRC v Harte [2026] UKUT 00112." */}
+            Sources: HMCTS; Civil Procedure Rules; Tribunal Procedure (First-tier Tribunal) (Tax Chamber) Rules 2009; Criminal Procedure Rules.
           </p>
         </div>
       </section>

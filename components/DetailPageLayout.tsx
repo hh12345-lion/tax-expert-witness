@@ -3,7 +3,7 @@ import PageHero from "./PageHero";
 import CTASection from "./CTASection";
 import FAQAccordion from "./FAQAccordion";
 import type { FAQ } from "@/lib/schema";
-import type { ContentTable } from "@/lib/data/tax-dispute-types";
+import type { ContentTable, ContentSection } from "@/lib/data/tax-dispute-types";
 
 type Breadcrumb = { label: string; href?: string };
 
@@ -13,6 +13,7 @@ export default function DetailPageLayout({
   paragraphs,
   faqs,
   tables,
+  sections,
   relatedLinks,
 }: {
   title: string;
@@ -20,6 +21,7 @@ export default function DetailPageLayout({
   paragraphs: string[];
   faqs: FAQ[];
   tables?: ContentTable[];
+  sections?: ContentSection[];
   relatedLinks?: { label: string; href: string; type: string }[];
 }) {
   return (
@@ -34,6 +36,21 @@ export default function DetailPageLayout({
               </p>
             ))}
           </div>
+
+          {sections && sections.length > 0 && (
+            <div className="mt-8 max-w-3xl min-w-0 space-y-8">
+              {sections.map((section) => (
+                <div key={section.heading}>
+                  <h2 className="text-xl font-bold text-heading mb-4">{section.heading}</h2>
+                  {section.paragraphs.map((p, i) => (
+                    <p key={i} className="text-body leading-relaxed mb-4">
+                      {p}
+                    </p>
+                  ))}
+                </div>
+              ))}
+            </div>
+          )}
 
           {tables && tables.length > 0 && (
             <div className="mt-10 max-w-3xl space-y-8">

@@ -6,6 +6,12 @@ export type ContentTable = {
   rows: string[][];
 };
 
+/** Extra headed content blocks shown after the intro paragraphs. */
+export type ContentSection = {
+  heading: string;
+  paragraphs: string[];
+};
+
 export type TaxDisputeType = {
   slug: string;
   title: string;
@@ -15,6 +21,7 @@ export type TaxDisputeType = {
   paragraphs: string[];
   faqs: FAQ[];
   tables?: ContentTable[];
+  sections?: ContentSection[];
   relatedTribunal?: { label: string; href: string };
   relatedInvestigation?: { label: string; href: string };
   relatedService: { label: string; href: string };
@@ -23,16 +30,49 @@ export type TaxDisputeType = {
 export const taxDisputeTypes: TaxDisputeType[] = [
   {
     slug: "vat-mtic-fraud-disputes",
-    title: "VAT MTIC Fraud Expert Witness UK",
+    // Previous title: "VAT MTIC Fraud Expert Witness UK"
+    title: "MTIC Fraud Expert Witness UK",
     shortTitle: "VAT MTIC Fraud",
-    metaTitle: "VAT MTIC Fraud Expert Witness UK | Input Tax Disputes",
+    // Previous metaTitle: "VAT MTIC Fraud Expert Witness UK | Input Tax Disputes"
+    metaTitle: "MTIC Fraud Explained: VAT Expert Witness Evidence UK",
+    // Previous metaDescription: "Expert witness evidence for UK VAT MTIC fraud disputes, knowledge test analysis, input tax denial challenges, and Mobilx v HMRC principles."
     metaDescription:
-      "Expert witness evidence for UK VAT MTIC fraud disputes, knowledge test analysis, input tax denial challenges, and Mobilx v HMRC principles.",
+      "MTIC fraud explained: how missing trader and carousel fraud work, the Kittel and Mobilx knowledge test, and where tax expert witness evidence fits in VAT appeals.",
     paragraphs: [
       "Missing Trader Intra-Community (MTIC) fraud is one of the most complex areas of UK VAT dispute. HMRC denies input tax to businesses connected to fraudulent VAT chains, even innocent traders, where it can demonstrate actual or constructive knowledge of the fraud connection. The knowledge test, established in Mobilx Ltd v HMRC [2010], requires HMRC to prove that the taxpayer knew or should have known that its transactions were connected to MTIC fraud.",
-      "Tax expert witnesses play a decisive role in MTIC disputes by analysing the due diligence conducted by the appellant, assessing red flags present in the transaction chain, and determining whether the knowledge test is met on the facts. Robust expert evidence on the knowledge test, combined with strong written representations, has resulted in HMRC cancelling VAT assessments and penalties entirely, including cases involving assessments exceeding £1.3 million.",
-      "Recent MTIC enforcement has seen HMRC issuing substantial input tax denial assessments, but expert challenge of HMRC's position on the knowledge test and transaction analysis has achieved significant successes. Early instruction of a VAT specialist tax expert witness is essential to build the evidential foundation before FTT proceedings.",
+      // Removed 2026-12-21 (outcome claims that cannot be verified):
+      // "Tax expert witnesses play a decisive role in MTIC disputes by analysing the due diligence conducted by the appellant, assessing red flags present in the transaction chain, and determining whether the knowledge test is met on the facts. Robust expert evidence on the knowledge test, combined with strong written representations, has resulted in HMRC cancelling VAT assessments and penalties entirely, including cases involving assessments exceeding £1.3 million.",
+      // "Recent MTIC enforcement has seen HMRC issuing substantial input tax denial assessments, but expert challenge of HMRC's position on the knowledge test and transaction analysis has achieved significant successes. Early instruction of a VAT specialist tax expert witness is essential to build the evidential foundation before FTT proceedings.",
+      "Tax expert witnesses assist in MTIC disputes by analysing the due diligence the appellant carried out, the features of the transactions that HMRC relies on, and how the facts measure against the knowledge test. The tribunal decides whether the test is met; the expert's role is to give an independent opinion on the technical and commercial questions behind it.",
+      "Early instruction of a VAT specialist tax expert witness helps the legal team understand the evidence before witness statements and the hearing bundle are finalised.",
     ],
+    // Added 2026-12-21 from Keyword Planner and Search Console data.
+    sections: [
+      {
+        heading: "What is MTIC fraud?",
+        paragraphs: [
+          "Missing Trader Intra-Community (MTIC) fraud is a VAT fraud in which a business acquires goods or services without paying VAT, sells them on charging VAT, and then disappears without paying that VAT to HMRC. The business that disappears is the \"missing trader\" or \"defaulter\".",
+          "In a simple acquisition fraud, the goods are sold into the domestic market and the fraudster keeps the VAT. In a carousel fraud, the same goods are sold through a chain of companies and exported again, so that a later trader in the chain (often called the \"broker\") reclaims input tax from HMRC on VAT that was never paid at the start of the chain. The goods can circulate several times.",
+          "Companies between the defaulter and the broker are often called \"buffers\". In contra-trading, a separate chain is used to make a broker's input tax claim look as though it relates to clean transactions. HMRC responds by denying the input tax claimed by traders it says knew or should have known that their transactions were connected with fraud.",
+          "The domestic reverse charge, introduced for mobile phones and computer chips in 2007 and later extended to other sectors, was designed to remove the opportunity for this fraud in the goods most often used. MTIC appeals still reach the tribunal, often concerning earlier periods or other sectors.",
+        ],
+      },
+      {
+        heading: "The knowledge test: Kittel and Mobilx",
+        paragraphs: [
+          "The test comes from the Court of Justice decision in Kittel and Recolta Recycling (joined cases C-439/04 and C-440/04, 2006): a trader who knew or should have known that its transaction was connected with fraudulent evasion of VAT is treated as a participant in that fraud and can be refused the right to deduct input tax.",
+          "In Mobilx Ltd v HMRC [2010] EWCA Civ 517, the Court of Appeal confirmed that HMRC bears the burden of proving knowledge, and explained that \"should have known\" means that the only reasonable explanation for the transaction, in the circumstances in which it took place, was that it was connected with fraud. The tribunal looks at the whole picture, not just individual transactions.",
+        ],
+      },
+      {
+        heading: "Where a tax expert witness fits in an MTIC appeal",
+        paragraphs: [
+          "Typical questions for an expert include whether the due diligence carried out was in line with what businesses in the sector did at the time, whether the pricing, margins, payment terms and supply chain were commercially unusual, and whether the features HMRC points to would have been apparent to a trader at the time.",
+          "The expert does not decide whether the trader knew or should have known; that is a question for the tribunal. Evidence that strays into deciding the case, or that argues for one side, is likely to carry little weight. Forensic accountants and transaction analysts often work alongside the tax expert on tracing and quantification.",
+        ],
+      },
+    ],
+
     faqs: [
       {
         question: "What is MTIC fraud and how does it affect VAT input tax claims?",
@@ -41,8 +81,24 @@ export const taxDisputeTypes: TaxDisputeType[] = [
       },
       {
         question: "How does a tax expert witness challenge HMRC's MTIC position?",
+        // Previous answer ended: "Robust expert evidence on the knowledge test, combined with strong written representations, can result in HMRC cancelling assessments and penalties entirely."
         answer:
-          "The tax expert analyses the due diligence conducted by the appellant, the red flags present in the transaction chain, and whether the knowledge test under Mobilx v HMRC [2010] is met. Robust expert evidence on the knowledge test, combined with strong written representations, can result in HMRC cancelling assessments and penalties entirely.",
+          "The tax expert analyses the due diligence conducted by the appellant, the features of the transaction chain that HMRC relies on, and the commercial context, so the tribunal can decide whether the knowledge test under Mobilx v HMRC [2010] is met.",
+      },
+      {
+        question: "What is a missing trader?",
+        answer:
+          "A missing trader is a VAT-registered business that charges VAT on its sales but disappears without paying that VAT to HMRC. In MTIC fraud it is usually the first UK business in the chain, sometimes called the defaulter.",
+      },
+      {
+        question: "What is carousel fraud?",
+        answer:
+          "Carousel fraud is a form of MTIC fraud in which the same goods are sold through a chain of businesses and exported, so that a trader later in the chain reclaims input tax that was never paid by the missing trader. The goods may go round the chain several times.",
+      },
+      {
+        question: "Who has to prove knowledge in an MTIC appeal?",
+        answer:
+          "HMRC. Under Mobilx Ltd v HMRC [2010] EWCA Civ 517, HMRC must prove that the trader knew or should have known that its transactions were connected with fraudulent evasion of VAT.",
       },
     ],
     relatedTribunal: { label: "First-tier Tribunal (Tax)", href: "/tribunals-courts/first-tier-tribunal-tax" },
@@ -233,6 +289,7 @@ export const taxDisputeTypes: TaxDisputeType[] = [
       "Tax professional negligence claims require a tax expert witness to assess the standard of care expected of a reasonably competent tax adviser, whether the advice given fell below that standard, the correct advice that should have been given (the but-for position), and the additional tax liability or loss caused by the negligent advice.",
       "The standard of care is assessed against the requirements of PCRT (Professional Conduct in Relation to Taxation) and the skill expected of a tax adviser practising in the relevant field. The expert must address both the technical correctness of the advice and whether material risks were properly communicated to the client.",
       "Loss quantification establishes the but-for position, what the claimant's tax position would have been had the adviser acted competently. The difference between this and the actual tax paid, including penalties and interest, represents the recoverable loss, subject to any SAAMCo scope of duty limitations.",
+      "Our main guide to negligent tax advice, covering common types of claim, causation, time limits and what the expert needs, is on the Tax Professional Negligence service page linked below.",
     ],
     faqs: [
       {
@@ -252,14 +309,34 @@ export const taxDisputeTypes: TaxDisputeType[] = [
     slug: "poca-tax-fraud-proceedings",
     title: "POCA Tax Fraud Expert Witness UK",
     shortTitle: "POCA Tax Fraud",
-    metaTitle: "POCA Tax Fraud Expert Witness UK | Benefit Calculation Challenges",
+    // Previous metaTitle: "POCA Tax Fraud Expert Witness UK | Benefit Calculation Challenges"
+    metaTitle: "Tax Fraud Litigation Expert Witness UK | POCA",
     metaDescription:
       "Expert witness evidence for UK POCA tax fraud proceedings, benefit calculation challenges and HMRC forensic reconstruction review.",
     paragraphs: [
       "Proceeds of Crime Act (POCA) proceedings involving tax fraud typically rely on HMRC's forensic reconstruction of undeclared income to calculate the criminal benefit figure. Tax expert witnesses challenge this by identifying where the reconstruction relies on flawed methodology, ignores actual circumstances, or fails to apply HMRC's own approved methods for business records reconstruction.",
       "In POCA proceedings, the forensic accountant addresses the financial numbers while the tax expert addresses the technical tax analysis, whether HMRC's assessment of the correct tax position is correct. This complementary approach is frequently the most effective strategy in complex tax fraud cases.",
-      "COP9 investigations can escalate to criminal proceedings where the taxpayer refuses the Contractual Disclosure Facility or HMRC determines the criminal route is more appropriate. Expert witnesses with experience in both civil COP9 and criminal tax proceedings are essential in navigating this evolving landscape in 2025 to 2026.",
+      // Previous: "COP9 investigations can escalate to criminal proceedings where the taxpayer refuses the Contractual Disclosure Facility or HMRC determines the criminal route is more appropriate. Expert witnesses with experience in both civil COP9 and criminal tax proceedings are essential in navigating this evolving landscape in 2025 to 2026.",
+      "COP9 investigations can move to the criminal route where the taxpayer rejects the Contractual Disclosure Facility or does not respond within 60 days, or where HMRC decides that a criminal investigation is more appropriate. HMRC reserves the discretion to investigate criminally; it is not automatic.",
     ],
+    // Added 2026-12-21 from Keyword Planner and Search Console data.
+    sections: [
+      {
+        heading: "Tax fraud litigation: criminal, confiscation and civil",
+        paragraphs: [
+          "Tax fraud litigation covers more than the criminal trial. A case may involve a criminal prosecution, confiscation proceedings under the Proceeds of Crime Act 2002 after conviction, and civil proceedings such as HMRC assessments for deliberate behaviour and the related penalties, which are appealed to the First-tier Tribunal.",
+          "Each forum has its own rules on expert evidence: Part 19 of the Criminal Procedure Rules in the criminal courts, Part 35 of the Civil Procedure Rules in the civil courts, and the Tribunal Procedure (First-tier Tribunal) (Tax Chamber) Rules 2009 in tax appeals. The expert's duty to the court or tribunal is the same in each.",
+        ],
+      },
+      {
+        heading: "Confiscation and the benefit figure",
+        paragraphs: [
+          "After a conviction, the Crown Court may make a confiscation order under Part 2 of the Proceeds of Crime Act 2002. The court decides whether the defendant has a criminal lifestyle, what the benefit from the criminal conduct was, and the amount available to satisfy an order.",
+          "In tax cases the benefit figure is often built on HMRC's calculation of the tax evaded. A tax expert witness can review whether that calculation applies the tax rules correctly, for example whether reliefs, allowances, the correct periods and the correct taxpayer have been taken into account.",
+        ],
+      },
+    ],
+
     faqs: [
       {
         question: "How does a tax expert witness challenge HMRC's POCA benefit calculation?",
@@ -268,8 +345,19 @@ export const taxDisputeTypes: TaxDisputeType[] = [
       },
       {
         question: "When does a COP9 investigation become criminal?",
+        // Previous answer: "COP9 is a civil investigation procedure, the taxpayer makes a full disclosure under the Contractual Disclosure Facility (CDF). Where the taxpayer refuses COP9 or HMRC determines the criminal route is more appropriate, criminal investigation follows. HMRC is increasingly considering whether its approach to COP9 investigations is appropriate, a live debate in the tax disputes community in 2025 to 2026."
         answer:
-          "COP9 is a civil investigation procedure, the taxpayer makes a full disclosure under the Contractual Disclosure Facility (CDF). Where the taxpayer refuses COP9 or HMRC determines the criminal route is more appropriate, criminal investigation follows. HMRC is increasingly considering whether its approach to COP9 investigations is appropriate, a live debate in the tax disputes community in 2025 to 2026.",
+          "COP9 is a civil procedure in which the taxpayer discloses deliberate behaviour under the Contractual Disclosure Facility (CDF). If the CDF offer is rejected, or not answered within 60 days, HMRC may begin a criminal investigation. Criminal investigation can also follow where a disclosure is materially incomplete or false.",
+      },
+      {
+        question: "What does a tax fraud expert witness do?",
+        answer:
+          "A tax fraud expert witness gives an independent opinion on the tax questions in a fraud case, such as the correct tax treatment of transactions, how much tax (if any) was actually due, and whether HMRC's calculation of the tax loss or benefit is sound. The expert's duty is to the court, not to the party paying the fee.",
+      },
+      {
+        question: "Which rules govern expert evidence in criminal tax cases?",
+        answer:
+          "Part 19 of the Criminal Procedure Rules. Rule 19.2 sets out the expert's duty to the court and rule 19.4 sets out what an expert's report must contain.",
       },
     ],
     relatedInvestigation: { label: "HMRC Criminal Investigation", href: "/hmrc-investigation-types/hmrc-criminal-investigation" },
@@ -285,7 +373,7 @@ export const taxDisputeTypes: TaxDisputeType[] = [
     paragraphs: [
       "Business records reconstruction is HMRC's technique for estimating undeclared turnover where business records are inadequate or incomplete. HMRC applies mark-up analysis (applying expected profit margins to purchases), lifestyle analysis (comparing personal expenditure to declared income), and industry comparisons to produce a figure for undeclared income.",
       "Tax expert witnesses challenge whether the correct methodology was applied and whether the figures are supportable. HMRC publishes guidance on approved reconstruction methods, including the cash flow method, the mark-up/margin method, and the lifestyle method. Where HMRC fails to follow its own approved methods, a tax expert witness can demonstrate the correct approach and produce more reliable results.",
-      "In one notable case, HMRC relied on a forensic accountant's reconstruction showing undeclared takings of £600,000. Independent expert review indicated the HMRC report relied on flawed and untested data, ignored actual circumstances, and did not accord with HMRC's own approved reconstruction methods, the correct figure was £100,000.",
+      // Removed 2026-12-21 (case example that cannot be verified): "In one notable case, HMRC relied on a forensic accountant's reconstruction showing undeclared takings of £600,000. Independent expert review indicated the HMRC report relied on flawed and untested data, ignored actual circumstances, and did not accord with HMRC's own approved reconstruction methods, the correct figure was £100,000.",
     ],
     faqs: [
       {
@@ -296,7 +384,8 @@ export const taxDisputeTypes: TaxDisputeType[] = [
       {
         question: "What are HMRC's approved methods for reconstruction?",
         answer:
-          "HMRC publishes guidance on approved reconstruction methods, including the cash flow method, the mark-up/margin method, and the lifestyle method. Where HMRC fails to follow its own approved methods, a tax expert witness can demonstrate the correct approach and produce more reliable results, in one case reducing HMRC's alleged undeclared income from £600,000 to £100,000.",
+          "HMRC publishes guidance on approved reconstruction methods, including the cash flow method, the mark-up/margin method, and the lifestyle method. Where HMRC fails to follow its own approved methods, a tax expert witness can demonstrate the correct approach and produce more reliable results.",
+        // Previous answer ended: "...more reliable results, in one case reducing HMRC's alleged undeclared income from £600,000 to £100,000."
       },
     ],
     relatedInvestigation: { label: "Code of Practice 8 (COP8)", href: "/hmrc-investigation-types/code-of-practice-8-cop8" },

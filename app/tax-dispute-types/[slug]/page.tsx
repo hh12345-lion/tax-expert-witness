@@ -57,6 +57,7 @@ export default async function TaxDisputeTypePage({ params }: Props) {
         paragraphs={dispute.paragraphs}
         faqs={dispute.faqs}
         tables={dispute.tables}
+        sections={dispute.sections}
         relatedLinks={relatedLinks}
       />
     </>
